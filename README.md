@@ -1,7 +1,7 @@
 <h2>Hey, I'm Ben!</h2>
 
 I'm currently working on AI tools, exploring threat detection, and researching malware analysis. <br>
-Check out my projects below, or head to <a href="https://github.com">my website</a> to learn more about me.
+Check out my projects below, or head to <a href="https://benjaminebutler.com/">my website</a> to learn more about me.
 
 ## Projects
 
