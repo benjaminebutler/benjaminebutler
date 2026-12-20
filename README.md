@@ -1,16 +1,74 @@
-## Hi there 👋
+<h2>Hey, I'm Ben!</h2>
 
-<!--
-**benjaminebutler/benjaminebutler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently working on AI tools, exploring threat detection, and researching malware analysis. <br>
+Check out my projects below, or head to <a href="https://github.com">my website</a> to learn more about me.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<b><a href="https://github.com">Placeholder</a></b><br>
+<sub><i>Lang · Lang1 · Lang2 · Lang3 · Lang4</i></sub>
+
+<p>Placeholder</p>
+
+<ul>
+<li>Placeholder</li>
+<li>Placeholder</li>
+</ul>
+
+</td>
+
+<td width="50%" valign="top">
+
+<b><a href="https://github.com">Placeholder</a></b><br>
+<sub><i>Lang · Lang1 · Lang2 · Lang3 · Lang4</i></sub>
+
+<p>Placeholder</p>
+
+<ul>
+<li>Placeholder</li>
+<li>Placeholder</li>
+</ul>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<b><a href="https://github.com">Placeholder</a></b><br>
+<sub><i>Lang · Lang1 · Lang2 · Lang3 · Lang4</i></sub>
+
+<p>Placeholder</p>
+
+<ul>
+<li>Placeholder</li>
+<li>Placeholder</li>
+</ul>
+
+</td>
+
+<td width="50%" valign="top">
+
+<b><a href="https://github.com">Placeholder</a></b><br>
+<sub><i>Lang · Lang1 · Lang2 · Lang3 · Lang4</i></sub>
+
+<p>Placeholder</p>
+
+<ul>
+<li>Placeholder</li>
+<li>Placeholder</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+## Skills & Tools
+
+**Languages:** `Python` `C/C++` `Bash` `Go` `PowerShell` `JavaScript` <br>
+**Security & Analysis:** `Ghidra` `x64dbg` `Sysinternals`<br>
+**Systems & Tooling:** `Linux` `Windows` `Codex` `Git` `Docker` `Claude Code`
